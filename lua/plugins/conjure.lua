@@ -1,9 +1,10 @@
 return {
   {
     "Olical/conjure",
-    ft = { "clojure", "fennel", "python" }, -- etc
+    ft = { "clojure", "fennel", "python", "lua" }, -- etc
     lazy = true,
     init = function()
+      vim.g["conjure#filetypes"] = { "clojure", "fennel", "python", "lua" }
       -- Set configuration options here
       -- Uncomment this to get verbose logging to help diagnose internal Conjure issues
       -- This is VERY helpful when reporting an issue with the project

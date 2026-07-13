@@ -30,3 +30,11 @@ https://github.com/nvim-java/nvim-java
 https://github.com/javiorfo/nvim-springtime
 
 https://github.com/JavaHello/spring-boot.nvim
+
+-- UPD
+
+Need to install tree-sitter explicitly
+
+MacOS:
+brew install tree-sitter
+brew install tree-sitter-cli

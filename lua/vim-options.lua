@@ -5,3 +5,6 @@ vim.cmd("set shiftwidth=4")
 vim.cmd("set number")
 vim.cmd("set relativenumber")
 vim.cmd("set clipboard+=unnamedplus")
+
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
